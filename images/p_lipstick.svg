@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe4ea"/><stop offset="1" stop-color="#ffc2d1"/></linearGradient></defs>
+<rect width="400" height="400" rx="24" fill="url(#g)"/>
+<rect x="175" y="200" width="50" height="120" rx="8" fill="#2c3e50"/><rect x="180" y="120" width="40" height="90" rx="6" fill="#e74c3c"/><path d="M180 150 l40 -30 v22 l-40 28 z" fill="#ff6b81"/><rect x="170" y="195" width="60" height="16" rx="4" fill="#f1c40f"/>
+<text x="200" y="368" font-size="24" font-family="Microsoft YaHei,sans-serif" fill="#333" text-anchor="middle" font-weight="bold">丝绒口红</text>
+</svg>

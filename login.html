@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登录 - 悦购优选</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+
+<!-- ========== 简化页头 ========== -->
+<header class="login-top">
+  <a class="lt-brand" href="index.html"><img src="images/logo.svg" width="36" height="36" alt="悦购优选" style="border-radius:10px">悦购优选</a>
+  <a class="lt-back" href="index.html">← 返回首页逛逛</a>
+</header>
+
+<main class="login-wrap">
+  <div class="login-card">
+
+    <!-- 左侧品牌展示区 -->
+    <aside class="login-side">
+      <div class="ls-inner">
+        <span class="ls-kicker">YUEGOU · WELCOME BACK</span>
+        <h1 class="ls-title">品质好物<br>悦享生活</h1>
+        <p class="ls-sub">登录悦购优选，同步你的订单、优惠券与浏览足迹，随时随地，把心仪好物带回家。</p>
+        <div class="ls-feats">
+          <div class="ls-feat"><i>🛡️</i>官方授权 · 正品保障假一赔十</div>
+          <div class="ls-feat"><i>🚚</i>全国包邮 · 大部分地区次日可达</div>
+          <div class="ls-feat"><i>↩️</i>七天无理由退换 · 售后无忧</div>
+          <div class="ls-feat"><i>🎟️</i>新客立领 30 元无门槛券</div>
+        </div>
+      </div>
+      <div class="ls-coupon">
+        <div><b><small>¥</small>30</b> <span class="lc-txt">新客专享券 · 登录即可领取</span></div>
+        <a class="lc-btn" href="index.html#coupon">去领券</a>
+      </div>
+    </aside>
+
+    <!-- 右侧登录表单 -->
+    <section class="login-main">
+      <h2 class="lm-title">欢迎登录</h2>
+      <p class="lm-sub" id="loginSub">未注册的手机号 / 用户名将自动创建账号</p>
+
+      <form id="loginForm" novalidate>
+        <div class="lm-field">
+          <label for="loginAccount">账号</label>
+          <div class="lm-input">
+            <span class="li-ico">👤</span>
+            <input id="loginAccount" type="text" maxlength="20" autocomplete="username"
+                   placeholder="手机号 / 用户名（演示环境：随便填）">
+          </div>
+        </div>
+        <div class="lm-field">
+          <label for="loginPwd">密码</label>
+          <div class="lm-input">
+            <span class="li-ico">🔒</span>
+            <input id="loginPwd" type="password" maxlength="20" autocomplete="current-password"
+                   placeholder="请输入密码（不填也可以直接登录）">
+          </div>
+        </div>
+        <div class="lm-row">
+          <label class="form-check m-0"><input class="form-check-input mt-0 me-1" type="checkbox" id="rememberMe" checked><span>记住我</span></label>
+          <a href="#" id="forgotLink">忘记密码？</a>
+        </div>
+        <button class="lm-btn" type="submit" id="loginBtn">登 录</button>
+      </form>
+
+      <div class="lm-or">其他方式登录</div>
+      <div class="lm-oauth">
+        <button type="button" data-oauth="微信" title="微信登录" aria-label="微信一键登录">💬</button>
+        <button type="button" data-oauth="QQ" title="QQ 登录" aria-label="QQ 一键登录">🐧</button>
+        <button type="button" data-oauth="支付宝" title="支付宝登录" aria-label="支付宝一键登录">💰</button>
+      </div>
+
+      <div class="lm-demo">
+        💡 这是一个用于跳转的演示登录页：账号、密码<b>随便填</b>或<b>留空</b>，点击「登录」都会直接进入商城，登录状态保存在浏览器 localStorage 中。
+        还没有账号？<a href="#" id="registerLink">立即注册（一键登录）</a>
+      </div>
+      <div class="lm-foot">登录即表示同意 <a href="#" data-agree="《用户协议》">《用户协议》</a> 与 <a href="#" data-agree="《隐私政策》">《隐私政策》</a></div>
+    </section>
+  </div>
+</main>
+
+<div id="testStatus" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

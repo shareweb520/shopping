@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>悦购优选 - 品质生活电商平台</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== 顶部公告条 ========== -->
+<div class="topbar">
+  <div class="container">
+    <div class="tb-marquee"><span>🎉 悦购优选年终好物节开启 · 全场满 199 减 50 · 新用户注册立领 30 元券 · 每日 10 点限时秒杀 · 全国包邮 7 天无理由退换</span></div>
+    <a class="tb-link d-none d-md-inline" href="#coupon">领券中心 ›</a>
+  </div>
+</div>
+
+<!-- ========== 主导航（技术点②：小屏汉堡菜单折叠展开） ========== -->
+<nav class="navbar navbar-expand-md navbar-main sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.svg" alt="悦购优选" width="32" height="32" class="me-2"><span>悦购优选</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-md-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">首页</a></li>
+        <li class="nav-item"><a class="nav-link" href="list.html">全部商品</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=数码电子">数码电子</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=服饰鞋包">服饰鞋包</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=家居生活">家居生活</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=美妆护肤">美妆护肤</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=食品生鲜">食品生鲜</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=运动户外">运动户外</a></li>
+      </ul>
+      <form class="nav-search me-2 my-2 my-md-0" id="navSearch" role="search">
+        <input type="search" id="navKeyword" placeholder="搜索好物 / 品牌" aria-label="搜索商品">
+        <button class="ns-btn" type="submit">搜索</button>
+      </form>
+      <a class="cart-pill me-2" href="detail.html">🛒 购物车 <span class="badge rounded-pill" id="cartCount">0</span></a>
+      <a class="user-pill" href="user.html" data-user-entry><span class="up-ico">👤</span><span class="up-txt">登录</span></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== 技术点③：轮播宣传栏（真实场景图 + 渐变遮罩 + 可点击 CTA） ========== -->
+<div class="hero-shell">
+  <div class="container">
+    <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel" data-bs-interval="4500">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="第1张"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="第2张"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="第3张"></button>
+      </div>
+      <div class="carousel-inner">
+
+        <div class="carousel-item active hero-item hero-1">
+          <img src="images/bg_hero1.jpg" class="hero-bg" alt="品质好物节">
+          <div class="hero-mask"></div>
+          <div class="hero-circle" style="width:340px;height:340px;right:-60px;top:-90px;"></div>
+          <div class="hero-circle" style="width:220px;height:220px;right:90px;bottom:-110px;"></div>
+          <div class="hero-content">
+            <span class="hero-kicker">YUEGOU · 年终好物节</span>
+            <h1 class="hero-title">品质好物<br>悦享生活</h1>
+            <p class="hero-sub">汇聚数码、服饰、家居、美妆全品类精选，把美好带回家</p>
+            <div class="hero-points"><span>✓ 全场满 199 减 50</span><span>✓ 正品保障</span><span>✓ 全国包邮</span></div>
+            <div class="hero-actions">
+              <a class="hero-cta" href="list.html" data-cta="全部商品">立即选购 <span>→</span></a>
+              <a class="hero-cta ghost" href="#coupon" data-cta="优惠券">先领券再逛</a>
+            </div>
+          </div>
+          <div class="hero-stamp"><div class="st-label">新客专享券</div><div class="st-num"><small>¥</small>30</div><div class="st-tip">无门槛 · 立即领取</div></div>
+        </div>
+
+        <div class="carousel-item hero-item hero-2">
+          <img src="images/bg_hero2.jpg" class="hero-bg" alt="限时特惠">
+          <div class="hero-mask"></div>
+          <div class="hero-circle" style="width:300px;height:300px;right:-40px;top:-70px;"></div>
+          <div class="hero-circle" style="width:190px;height:190px;right:130px;bottom:-90px;"></div>
+          <div class="hero-content">
+            <span class="hero-kicker">FLASH SALE · 每日 10 点开抢</span>
+            <h1 class="hero-title">限时特惠<br>低至 5 折</h1>
+            <p class="hero-sub">爆款好物直降到底，数量有限，手慢无</p>
+            <div class="hero-points"><span>✓ 每日秒杀</span><span>✓ 折上再减</span><span>✓ 限量抢购</span></div>
+            <div class="hero-actions">
+              <a class="hero-cta" href="#flash" data-cta="限时秒杀">抢购降价 <span>→</span></a>
+              <a class="hero-cta ghost" href="list.html?cat=服饰鞋包" data-cta="服饰鞋包">看服饰专场</a>
+            </div>
+          </div>
+          <div class="hero-stamp"><div class="st-label">限时折扣</div><div class="st-num">5<small>折</small></div><div class="st-tip">精选爆款 · 先到先得</div></div>
+        </div>
+
+        <div class="carousel-item hero-item hero-3">
+          <img src="images/bg_hero3.jpg" class="hero-bg" alt="新品上架">
+          <div class="hero-mask"></div>
+          <div class="hero-circle" style="width:320px;height:320px;right:-70px;top:-80px;"></div>
+          <div class="hero-circle" style="width:200px;height:200px;right:100px;bottom:-100px;"></div>
+          <div class="hero-content">
+            <span class="hero-kicker">NEW ARRIVAL · 本周上新</span>
+            <h1 class="hero-title">新品上架<br>抢先体验</h1>
+            <p class="hero-sub">数码潮品与生活新物同步到货，第一时间尝鲜</p>
+            <div class="hero-points"><span>✓ 官方首发</span><span>✓ 新品价保</span><span>✓ 晒单有礼</span></div>
+            <div class="hero-actions">
+              <a class="hero-cta" href="list.html?cat=数码电子" data-cta="数码电子">查看新品 <span>→</span></a>
+              <a class="hero-cta ghost" href="detail.html?id=p03" data-cta="智能手表">看明星单品</a>
+            </div>
+          </div>
+          <div class="hero-stamp"><div class="st-label">上新福利</div><div class="st-num"><small>¥</small>50</div><div class="st-tip">新品专享 · 满 399 可用</div></div>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">上一张</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">下一张</span>
+      </button>
+    </div>
+
+    <!-- 金刚区快捷分类 -->
+    <section class="quick-card" id="quickCats">
+      <div class="row text-center g-3 gx-1">
+        <div class="col-4 col-md-2"><a href="list.html?cat=数码电子" class="cat-entry"><div class="cat-icon c1">📱</div><span>数码电子</span></a></div>
+        <div class="col-4 col-md-2"><a href="list.html?cat=服饰鞋包" class="cat-entry"><div class="cat-icon c2">👕</div><span>服饰鞋包</span></a></div>
+        <div class="col-4 col-md-2"><a href="list.html?cat=家居生活" class="cat-entry"><div class="cat-icon c3">🏠</div><span>家居生活</span></a></div>
+        <div class="col-4 col-md-2"><a href="list.html?cat=美妆护肤" class="cat-entry"><div class="cat-icon c4">💄</div><span>美妆护肤</span></a></div>
+        <div class="col-4 col-md-2"><a href="list.html?cat=食品生鲜" class="cat-entry"><div class="cat-icon c5">🍓</div><span>食品生鲜</span></a></div>
+        <div class="col-4 col-md-2"><a href="list.html?cat=运动户外" class="cat-entry"><div class="cat-icon c6">🏀</div><span>运动户外</span></a></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ========== 领券中心 ========== -->
+  <section class="section-card" id="coupon">
+    <div class="section-title"><h4>🎟️ 领券中心 <span class="st-en">COUPON CENTER</span></h4><a href="list.html">去使用 ›</a></div>
+    <div class="coupon-strip">
+      <div class="coupon"><div><div class="cp-amount"><small>¥</small>30</div><div class="cp-info">新客无门槛券<br>全场通用</div></div><button class="cp-btn" data-coupon="30元新客券">立即领取</button></div>
+      <div class="coupon"><div><div class="cp-amount"><small>¥</small>50</div><div class="cp-info">满 199 减 50<br>好物节专享</div></div><button class="cp-btn" data-coupon="满199减50券">立即领取</button></div>
+      <div class="coupon"><div><div class="cp-amount"><small>¥</small>100</div><div class="cp-info">满 599 减 100<br>数码品类可用</div></div><button class="cp-btn" data-coupon="满599减100券">立即领取</button></div>
+      <div class="coupon"><div><div class="cp-amount">8.5<small>折</small></div><div class="cp-info">会员折扣券<br>不与满减叠加</div></div><button class="cp-btn" data-coupon="会员8.5折券">立即领取</button></div>
+    </div>
+  </section>
+
+  <!-- ========== 技术点⑥：媒体查询——不同终端显示不同内容 ========== -->
+  <section class="promo-note text-center py-2 mb-3">
+    <span class="d-none d-md-inline">💻 电脑端用户专享：全场包邮 · 会员积分翻倍 · 专属客服通道</span>
+    <span class="d-md-none">📱 手机端专享：每日签到领优惠券 · 下单再减 5 元</span>
+  </section>
+
+  <!-- ========== 限时秒杀 ========== -->
+  <section class="flash-card" id="flash">
+    <div class="section-title">
+      <h4>⚡ 限时秒杀 <span class="st-en">FLASH SALE</span></h4>
+      <div class="d-flex align-items-center gap-3">
+        <div class="countdown">距结束 <b id="cdH">02</b>:<b id="cdM">45</b>:<b id="cdS">18</b></div>
+        <a href="list.html">更多好物 ›</a>
+      </div>
+    </div>
+    <div class="row g-3" id="saleGrid"></div>
+  </section>
+
+  <!-- ========== 新品上架（技术点⑤ Touch 事件：横向拖动） ========== -->
+  <section class="section-card">
+    <div class="section-title"><h4>✨ 新品上架 <span class="st-en">NEW ARRIVAL · 左右滑动查看更多</span></h4><a href="list.html">查看全部 ›</a></div>
+    <div class="touch-scroll" id="newGrid"><div class="touch-track d-flex" id="newTrack"></div></div>
+  </section>
+
+  <!-- ========== 猜你喜欢 ========== -->
+  <section class="section-card">
+    <div class="section-title"><h4>💖 猜你喜欢 <span class="st-en">RECOMMENDED FOR YOU</span></h4><a href="list.html">换一批 ›</a></div>
+    <div class="row g-3" id="recGrid"></div>
+  </section>
+
+  <!-- ========== 服务保障 ========== -->
+  <section class="section-card" id="service">
+    <div class="service-grid">
+      <div class="service-item"><div class="service-icon">🚚</div><h6>极速配送</h6><small class="text-muted">全国包邮，次日可达</small></div>
+      <div class="service-item"><div class="service-icon">🛡️</div><h6>正品保障</h6><small class="text-muted">官方授权，假一赔十</small></div>
+      <div class="service-item service-click" data-chat-open role="button" tabindex="0" title="点击打开在线客服"><div class="service-icon">💬</div><h6>在线客服</h6><small class="text-muted">点击咨询 · 7×24 小时</small></div>
+      <div class="service-item"><div class="service-icon">↩️</div><h6>无忧退换</h6><small class="text-muted">七天无理由退换</small></div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer-main mt-2">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4"><div class="f-brand mb-2">🛍️ 悦购优选</div><small>品质生活电商平台 · 用心挑选每一件好物<br>正品保障 · 全国包邮 · 七天无理由退换</small></div>
+      <div class="col-md-4"><h6 class="text-white">购物指南</h6><small>首页 · 全部商品 · 领券中心 · 限时秒杀 · 购物车 · 我的订单</small></div>
+      <div class="col-md-4"><h6 class="text-white">服务保障</h6><small>正品保障 · 全国包邮 · 7 天无理由退换 · 在线客服</small></div>
+    </div>
+    <hr style="border-color:rgba(255,255,255,.12)">
+    <div class="text-center"><small>© 2026 悦购优选 YUEGOU · 品质好物 悦享生活</small></div>
+  </div>
+</footer>
+
+<!-- 悬浮工具 / 移动端底部 tabbar -->
+<div class="float-tools">
+  <button class="float-btn" id="serviceBtn" title="在线客服">💬</button>
+  <button class="float-btn" id="topBtn" title="回到顶部">↑</button>
+</div>
+<div class="tabbar">
+  <a href="index.html" class="active"><span class="ti">🏠</span>首页</a>
+  <a href="list.html"><span class="ti">🧩</span>分类</a>
+  <a href="detail.html"><span class="ti">🛒</span>购物车</a>
+  <a href="user.html"><span class="ti">👤</span>我的</a>
+</div>
+
+<div id="testStatus" hidden></div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/cartpanel.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

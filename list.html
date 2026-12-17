@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全部商品 - 悦购优选</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="container">
+  <div class="tb-marquee"><span>🎉 悦购优选年终好物节 · 全场满 199 减 50 · 新用户立领 30 元券 · 全国包邮</span></div>
+  <a class="tb-link d-none d-md-inline" href="index.html#coupon">领券中心 ›</a>
+</div></div>
+
+<nav class="navbar navbar-expand-md navbar-main sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.svg" alt="悦购优选" width="32" height="32" class="me-2"><span>悦购优选</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-md-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+        <li class="nav-item"><a class="nav-link active" href="list.html">全部商品</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=数码电子">数码电子</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=服饰鞋包">服饰鞋包</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=家居生活">家居生活</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=美妆护肤">美妆护肤</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=食品生鲜">食品生鲜</a></li>
+        <li class="nav-item cat-link"><a class="nav-link" href="list.html?cat=运动户外">运动户外</a></li>
+      </ul>
+      <a class="cart-pill me-2" href="detail.html">🛒 购物车 <span class="badge rounded-pill" id="cartCount">0</span></a>
+      <a class="user-pill" href="user.html" data-user-entry><span class="up-ico">👤</span><span class="up-txt">登录</span></a>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-4">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb mb-3">
+    <li class="breadcrumb-item"><a href="index.html">首页</a></li>
+    <li class="breadcrumb-item active">全部商品</li>
+  </ol></nav>
+
+  <section class="section-card">
+    <div class="section-title"><h4>🛍️ 全部商品 <span class="st-en">ALL PRODUCTS · 16 件精选好物</span></h4><span class="text-muted small" id="resultCount"></span></div>
+
+    <!-- 技术点④：标签页功能——分类筛选 -->
+    <ul class="nav nav-tabs mb-3" id="catTabs" role="tablist">
+      <li class="nav-item" role="presentation"><button class="nav-link active" data-cat="全部" role="tab">全部商品</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-cat="数码电子" role="tab">数码电子</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-cat="服饰鞋包" role="tab">服饰鞋包</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-cat="家居生活" role="tab">家居生活</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-cat="美妆护肤" role="tab">美妆护肤</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-cat="食品生鲜" role="tab">食品生鲜</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-cat="运动户外" role="tab">运动户外</button></li>
+    </ul>
+
+    <div class="row g-3 mb-4 align-items-center">
+      <div class="col-md-6"><input type="search" id="searchInput" class="form-control" placeholder="🔍 搜索商品名称、品类或卖点…"></div>
+      <div class="col-md-3">
+        <select id="sortSelect" class="form-select">
+          <option value="default">默认排序</option><option value="priceAsc">价格从低到高</option><option value="priceDesc">价格从高到低</option>
+        </select>
+      </div>
+      <div class="col-md-3"><span class="text-muted small">正品保障 · 全国包邮 · 七天无理由退换</span></div>
+    </div>
+
+    <div class="row g-3" id="listGrid"></div>
+  </section>
+</div>
+
+<footer class="footer-main mt-2"><div class="container text-center"><small>© 2026 悦购优选 YUEGOU · 品质好物 悦享生活 · 全国包邮</small></div></footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="serviceBtn" title="在线客服">💬</button>
+  <button class="float-btn" id="topBtn" title="回到顶部">↑</button>
+</div>
+<div class="tabbar">
+  <a href="index.html"><span class="ti">🏠</span>首页</a>
+  <a href="list.html" class="active"><span class="ti">🧩</span>分类</a>
+  <a href="detail.html"><span class="ti">🛒</span>购物车</a>
+  <a href="user.html"><span class="ti">👤</span>我的</a>
+</div>
+
+<div id="testStatus" hidden></div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/cartpanel.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/list.js"></script>
+</body>
+</html>

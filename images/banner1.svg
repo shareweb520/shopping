@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b247a"/><stop offset="1" stop-color="#1bcedf"/></linearGradient></defs>
+<rect width="1200" height="420" fill="url(#b)"/>
+<circle cx="1030" cy="90" r="180" fill="#fff" opacity=".08"/><circle cx="160" cy="360" r="140" fill="#fff" opacity=".08"/>
+<text x="80" y="180" font-size="72" font-weight="bold" font-family="Microsoft YaHei,sans-serif" fill="#fff">品质好物</text>
+<text x="84" y="250" font-size="30" font-family="Microsoft YaHei,sans-serif" fill="#fff" opacity=".95">悦购优选 · 汇聚生活每一份美好</text>
+<rect x="84" y="290" width="180" height="62" rx="31" fill="#fff"/>
+<text x="174" y="332" font-size="28" font-weight="bold" font-family="Microsoft YaHei,sans-serif" fill="#5b247a" text-anchor="middle">立即选购</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3f0ff"/><stop offset="1" stop-color="#c1dcff"/></linearGradient></defs>
+<rect width="400" height="400" rx="24" fill="url(#g)"/>
+<path d="M150 110 l50 26 50 -26 60 40 -30 50 -20 -12 v120 H190 V188 l-20 12 -30 -50 z" fill="#3498db"/><path d="M180 108 q20 26 40 0" fill="none" stroke="#fff" stroke-width="6"/>
+<text x="200" y="368" font-size="24" font-family="Microsoft YaHei,sans-serif" fill="#333" text-anchor="middle" font-weight="bold">纯棉T恤</text>
+</svg>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人中心 - 悦购优选</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== 顶部公告条 ========== -->
+<div class="topbar"><div class="container">
+  <div class="tb-marquee"><span>🎉 悦购优选年终好物节 · 全场满 199 减 50 · 新用户立领 30 元券 · 全国包邮</span></div>
+  <a class="tb-link d-none d-md-inline" href="index.html#coupon">领券中心 ›</a>
+</div></div>
+
+<!-- ========== 主导航 ========== -->
+<nav class="navbar navbar-expand-md navbar-main sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.svg" alt="悦购优选" width="32" height="32" class="me-2"><span>悦购优选</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-md-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+        <li class="nav-item"><a class="nav-link" href="list.html">全部商品</a></li>
+        <li class="nav-item"><a class="nav-link" href="user.html">个人中心</a></li>
+        <li class="nav-item"><a class="nav-link" href="user.html?tab=orders">我的订单</a></li>
+        <li class="nav-item"><a class="nav-link" href="user.html?tab=history">历史浏览</a></li>
+        <li class="nav-item"><a class="nav-link" href="user.html?tab=settings">设置</a></li>
+      </ul>
+      <a class="cart-pill me-2" href="detail.html">🛒 购物车 <span class="badge rounded-pill" id="cartCount">0</span></a>
+      <a class="user-pill" href="user.html" data-user-entry><span class="up-ico">👤</span><span class="up-txt">登录</span></a>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-4">
+
+  <!-- ========== 个人资料头部 ========== -->
+  <section class="user-hero" id="userHero">
+    <div class="uh-main">
+      <div class="uh-avatar" id="uhAvatar">悦</div>
+      <div>
+        <div class="uh-name"><span id="uhName">未登录</span><span class="uh-level" id="uhLevel">黄金会员</span></div>
+        <div class="uh-sub" id="uhSub">登录后可同步订单、优惠券与浏览足迹</div>
+      </div>
+      <button class="uh-login" id="uhLoginBtn" type="button">登录 / 注册</button>
+    </div>
+    <div class="uh-stats">
+      <div><b id="stCoupons">3</b><span>优惠券</span></div>
+      <div><b id="stPoints">2,680</b><span>积分</span></div>
+      <div><b id="stBalance">¥128.00</b><span>余额</span></div>
+      <div><b id="stFoot">0</b><span>浏览足迹</span></div>
+    </div>
+  </section>
+
+  <!-- ========== 我的订单：状态快捷入口（参考淘宝/京东） ========== -->
+  <section class="section-card" id="orderEntryCard">
+    <div class="section-title"><h4>📦 我的订单 <span class="st-en">MY ORDERS</span></h4><a href="#" class="order-jump" data-status="全部">全部订单 ›</a></div>
+    <div class="order-entries" id="orderEntries">
+      <button class="oe-item" type="button" data-status="待付款"><span class="oe-ico">💳</span><span class="oe-label">待付款</span><span class="oe-badge zero" id="cntPay">0</span></button>
+      <button class="oe-item" type="button" data-status="待发货"><span class="oe-ico">📦</span><span class="oe-label">待发货</span><span class="oe-badge zero" id="cntShip">0</span></button>
+      <button class="oe-item" type="button" data-status="待收货"><span class="oe-ico">🚚</span><span class="oe-label">待收货</span><span class="oe-badge zero" id="cntRecv">0</span></button>
+      <button class="oe-item" type="button" data-status="待评价"><span class="oe-ico">✍️</span><span class="oe-label">待评价</span><span class="oe-badge zero" id="cntReview">0</span></button>
+      <button class="oe-item" type="button" data-status="售后中"><span class="oe-ico">🛠️</span><span class="oe-label">退款/售后</span><span class="oe-badge zero" id="cntAfter">0</span></button>
+    </div>
+  </section>
+
+  <div class="row g-3">
+    <!-- 左侧菜单 -->
+    <div class="col-lg-3">
+      <aside class="um-side" id="umSide" aria-label="个人中心菜单">
+        <button class="um-link active" type="button" data-pane="recent"><span class="ul-ico">🛍️</span>最近购买</button>
+        <button class="um-link" type="button" data-pane="orders"><span class="ul-ico">📦</span>我的订单</button>
+        <button class="um-link" type="button" data-pane="history"><span class="ul-ico">👣</span>历史浏览</button>
+        <button class="um-link" type="button" data-pane="coupons"><span class="ul-ico">🎟️</span>优惠券</button>
+        <button class="um-link" type="button" data-pane="address"><span class="ul-ico">📍</span>收货地址</button>
+        <button class="um-link" type="button" data-pane="settings"><span class="ul-ico">⚙️</span>设置</button>
+      </aside>
+    </div>
+
+    <!-- 右侧内容面板 -->
+    <div class="col-lg-9">
+
+      <!-- 最近购买 -->
+      <section class="section-card um-panel active" id="pane-recent">
+        <div class="section-title"><h4>🛍️ 最近购买 <span class="st-en">RECENT PURCHASES</span></h4><a href="#" class="switch-pane" data-to="orders">查看全部订单 ›</a></div>
+        <div class="recent-strip" id="recentStrip"></div>
+      </section>
+
+      <!-- 我的订单 -->
+      <section class="section-card um-panel" id="pane-orders">
+        <div class="section-title"><h4>📦 我的订单 <span class="st-en">MY ORDERS</span></h4><span class="text-muted small" id="orderSummary"></span></div>
+        <div class="of-chips" id="orderChips">
+          <button class="of-chip active" type="button" data-status="全部">全部</button>
+          <button class="of-chip" type="button" data-status="待付款">待付款</button>
+          <button class="of-chip" type="button" data-status="待发货">待发货</button>
+          <button class="of-chip" type="button" data-status="待收货">待收货</button>
+          <button class="of-chip" type="button" data-status="待评价">待评价</button>
+          <button class="of-chip" type="button" data-status="已完成">已完成</button>
+          <button class="of-chip" type="button" data-status="售后中">退款/售后</button>
+        </div>
+        <div id="orderList"></div>
+      </section>
+
+      <!-- 历史浏览 -->
+      <section class="section-card um-panel" id="pane-history">
+        <div class="section-title"><h4>👣 历史浏览 <span class="st-en">BROWSING HISTORY</span></h4><button class="obtn" type="button" id="clearHistoryBtn">🗑️ 清空浏览记录</button></div>
+        <div class="hist-head"><span id="histSummary">共 0 条足迹</span><span>仅保存在本机浏览器</span></div>
+        <div id="historyList"></div>
+      </section>
+
+      <!-- 优惠券 -->
+      <section class="section-card um-panel" id="pane-coupons">
+        <div class="section-title"><h4>🎟️ 我的优惠券 <span class="st-en">MY COUPONS</span></h4><a href="index.html#coupon">去领券中心 ›</a></div>
+        <div id="couponList"></div>
+      </section>
+
+      <!-- 收货地址 -->
+      <section class="section-card um-panel" id="pane-address">
+        <div class="section-title"><h4>📍 收货地址 <span class="st-en">ADDRESS BOOK</span></h4><button class="obtn primary" type="button" id="addAddrBtn">+ 新增地址</button></div>
+        <div id="addrList"></div>
+      </section>
+
+      <!-- 设置 -->
+      <section class="section-card um-panel" id="pane-settings">
+        <div class="section-title"><h4>⚙️ 设置 <span class="st-en">SETTINGS</span></h4></div>
+
+        <h6 class="fw-bold mb-1">👤 个人资料</h6>
+        <div class="set-row">
+          <div><div class="sr-title">昵称</div><div class="sr-desc" id="setNickDesc">登录后可修改昵称，用于评价与客服称呼</div></div>
+          <div class="set-nick"><input id="nickInput" type="text" maxlength="12" placeholder="请输入昵称"><button type="button" id="saveNickBtn">保存</button></div>
+        </div>
+        <div class="set-row">
+          <div><div class="sr-title">会员等级</div><div class="sr-desc">当前为黄金会员 · 再消费 ¥1,320 即可升级铂金会员，享双倍积分</div></div>
+          <span class="uh-level" style="background:linear-gradient(90deg,#fff3c9,#ffd76e);color:#8a5a00;font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px">黄金会员</span>
+        </div>
+        <div class="set-row">
+          <div><div class="sr-title">绑定手机</div><div class="sr-desc" id="setPhoneDesc">未登录 · 登录后可查看绑定手机号</div></div>
+          <button class="obtn" type="button" data-demo="更换手机号">更换</button>
+        </div>
+
+        <h6 class="fw-bold mb-1 mt-4">🔔 消息通知</h6>
+        <div class="set-row">
+          <div><div class="sr-title">订单与物流通知</div><div class="sr-desc">付款、发货、签收等订单状态变更时提醒我</div></div>
+          <div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="swOrder" data-setting="notifyOrder" aria-label="订单与物流通知"></div>
+        </div>
+        <div class="set-row">
+          <div><div class="sr-title">优惠活动推送</div><div class="sr-desc">秒杀、满减、新品上架等促销消息</div></div>
+          <div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="swPromo" data-setting="notifyPromo" aria-label="优惠活动推送"></div>
+        </div>
+        <div class="set-row">
+          <div><div class="sr-title">客服消息提醒</div><div class="sr-desc">客服回复、售后进度更新时通知我</div></div>
+          <div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="swChat" data-setting="notifyChat" aria-label="客服消息提醒"></div>
+        </div>
+
+        <h6 class="fw-bold mb-1 mt-4">🧹 隐私与缓存</h6>
+        <div class="set-row">
+          <div><div class="sr-title">清除浏览记录</div><div class="sr-desc" id="setHistDesc">当前共有 0 条浏览足迹</div></div>
+          <button class="obtn" type="button" id="setClearHistBtn">清除</button>
+        </div>
+        <div class="set-row">
+          <div><div class="sr-title">重置演示数据</div><div class="sr-desc">恢复初始的订单、足迹与通知设置（不影响登录状态与购物车）</div></div>
+          <button class="obtn" type="button" id="resetDemoBtn">重置</button>
+        </div>
+
+        <h6 class="fw-bold mb-1 mt-4">🛡️ 账号与安全</h6>
+        <div class="set-row">
+          <div><div class="sr-title">退出登录</div><div class="sr-desc" id="logoutDesc">当前未登录，登录后可同步订单与足迹</div></div>
+          <button class="obtn" type="button" id="logoutBtn">退出登录</button>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer-main mt-2">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4"><div class="f-brand mb-2">🛍️ 悦购优选</div><small>品质生活电商平台 · 用心挑选每一件好物<br>正品保障 · 全国包邮 · 七天无理由退换</small></div>
+      <div class="col-md-4"><h6 class="text-white">购物指南</h6><small>首页 · 全部商品 · 领券中心 · 限时秒杀 · 购物车 · 我的订单</small></div>
+      <div class="col-md-4"><h6 class="text-white">服务保障</h6><small>正品保障 · 全国包邮 · 7 天无理由退换 · 在线客服</small></div>
+    </div>
+    <hr style="border-color:rgba(255,255,255,.12)">
+    <div class="text-center"><small>© 2026 悦购优选 YUEGOU · 品质好物 悦享生活</small></div>
+  </div>
+</footer>
+
+<!-- 悬浮工具 / 移动端底部 tabbar -->
+<div class="float-tools">
+  <button class="float-btn" id="serviceBtn" title="在线客服" aria-label="在线客服">💬</button>
+  <button class="float-btn" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="tabbar">
+  <a href="index.html"><span class="ti">🏠</span>首页</a>
+  <a href="list.html"><span class="ti">🧩</span>分类</a>
+  <a href="detail.html"><span class="ti">🛒</span>购物车</a>
+  <a href="user.html" class="active"><span class="ti">👤</span>我的</a>
+</div>
+
+<div id="testStatus" hidden></div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/cartpanel.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/user.js"></script>
+</body>
+</html>

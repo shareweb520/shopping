@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商品详情与购物车 - 悦购优选</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="container">
+  <div class="tb-marquee"><span>🎉 悦购优选年终好物节 · 全场满 199 减 50 · 新用户立领 30 元券 · 全国包邮</span></div>
+  <a class="tb-link d-none d-md-inline" href="index.html#coupon">领券中心 ›</a>
+</div></div>
+
+<nav class="navbar navbar-expand-md navbar-main sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.svg" alt="悦购优选" width="32" height="32" class="me-2"><span>悦购优选</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-md-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+        <li class="nav-item"><a class="nav-link" href="list.html">全部商品</a></li>
+        <li class="nav-item"><a class="nav-link active" href="detail.html">商品详情</a></li>
+      </ul>
+      <a class="cart-pill me-2" href="#cartSection">🛒 购物车 <span class="badge rounded-pill" id="cartCount">0</span></a>
+      <a class="user-pill" href="user.html" data-user-entry><span class="up-ico">👤</span><span class="up-txt">登录</span></a>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-4">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb mb-3">
+    <li class="breadcrumb-item"><a href="index.html">首页</a></li>
+    <li class="breadcrumb-item"><a href="list.html">全部商品</a></li>
+    <li class="breadcrumb-item active" id="crumbName" aria-current="page">商品详情</li>
+  </ol></nav>
+
+  <!-- ========== 商品详情主区 ========== -->
+  <section class="detail-panel" id="detailSection">
+    <div class="row g-4">
+      <!-- 主图 + 缩略图 -->
+      <div class="col-md-5">
+        <img id="detailImg" class="detail-img" src="images/p01.jpg" alt="商品图片">
+        <div class="gallery-thumbs" id="galleryThumbs"></div>
+        <div class="tag-line mt-3"><span>✓ 正品保障</span><span>✓ 全国包邮</span><span>✓ 七天无理由</span><span>✓ 极速发货</span></div>
+      </div>
+      <!-- 商品信息 -->
+      <div class="col-md-7">
+        <div class="d-flex align-items-center gap-2 mb-2"><span class="badge-tag tag-hot" style="position:static">悦购自营</span><span class="text-muted small" id="detailCat">数码电子</span><span class="text-muted small" id="specCat">数码电子</span></div>
+        <h1 class="detail-title" id="detailName">智能手机 Xiaomi 14</h1>
+        <div class="detail-sub mb-3" id="detailSub"></div>
+        <div class="price-box">
+          <div class="d-flex align-items-end gap-3 flex-wrap">
+            <span class="total-price" id="detailPrice"><small>¥</small>3999</span>
+            <del class="old-price fs-6" id="detailOld"></del>
+            <span class="badge" style="background:var(--brand);color:#fff" id="detailOff"></span>
+          </div>
+          <div class="meta-row">
+            <span>已售 <b id="detailSold"></b></span>
+            <span>评分 <b id="detailRating"></b></span>
+            <span>评价 <b id="detailReviewCount"></b> 条</span>
+            <span>品牌 <b id="detailBrand"></b></span>
+          </div>
+        </div>
+        <div class="tag-line" id="detailTags"></div>
+        <p class="text-secondary small lh-lg mb-3" id="detailDesc"></p>
+        <div class="d-flex align-items-center gap-2 my-3 flex-wrap">
+          <span class="small text-muted">数量：</span>
+          <button class="qty-btn" id="qtyMinus">−</button>
+          <input class="qty-input" id="qtyInput" type="number" value="1" min="1" max="99">
+          <button class="qty-btn" id="qtyPlus">+</button>
+          <span class="small text-muted ms-2">库存充足 · 48 小时内发货</span>
+        </div>
+        <div class="d-flex gap-2 flex-wrap">
+          <button class="btn btn-lg detail-buy" id="addCartBtn">🛒 加入购物车</button>
+          <button class="btn btn-lg btn-outline-danger" id="buyNowBtn">立即购买</button>
+          <a href="list.html" class="btn btn-lg btn-outline-secondary">继续购物</a>
+        </div>
+        <div class="service-grid mt-4 pt-3" style="border-top:1px dashed #eceef3">
+          <div class="service-item"><div class="service-icon" style="width:42px;height:42px;font-size:20px">🚚</div><small>极速配送</small></div>
+          <div class="service-item"><div class="service-icon" style="width:42px;height:42px;font-size:20px">🛡️</div><small>正品保障</small></div>
+          <div class="service-item"><div class="service-icon" style="width:42px;height:42px;font-size:20px">↩️</div><small>无忧退换</small></div>
+          <div class="service-item service-click" data-chat-open role="button" tabindex="0" title="点击打开在线客服"><div class="service-icon" style="width:42px;height:42px;font-size:20px">💬</div><small>在线客服 · 点击咨询</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== 技术点④：标签页 ========== -->
+    <ul class="nav nav-tabs mt-4" id="detailTabs" role="tablist">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tabDesc" role="tab">商品详情</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabSpec" role="tab">规格参数</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabReview" role="tab">用户评价</button></li>
+    </ul>
+    <div class="tab-content">
+      <!-- 图文详情 -->
+      <div class="tab-pane fade show active" id="tabDesc">
+        <h6 class="fw-bold mb-3">✨ 核心卖点</h6>
+        <div class="selling-points" id="detailHighlights"></div>
+        <h6 class="fw-bold mb-3">📖 商品介绍</h6>
+        <div class="detail-story" id="detailStory"></div>
+      </div>
+      <!-- 规格参数 -->
+      <div class="tab-pane fade" id="tabSpec">
+        <h6 class="fw-bold mb-3">📋 规格参数表</h6>
+        <table class="spec-table"><tbody id="specBody"></tbody></table>
+        <p class="text-muted small mt-3 mb-0">* 以上参数由厂商提供，因批次或测量方式不同可能存在细微差异，请以实物为准。</p>
+      </div>
+      <!-- 用户评价 -->
+      <div class="tab-pane fade" id="tabReview">
+        <div class="review-summary">
+          <div><div class="review-score" id="reviewScore">4.9<small> / 5.0</small></div><div class="stars">★★★★★</div></div>
+          <div class="flex-grow-1"><div class="small text-muted mb-2">共 <b id="reviewTotal">6</b> 条真实评价 · 好评率 <b id="reviewGood">98%</b></div>
+            <div class="review-tags"><span>做工精细 32</span><span>物流快 28</span><span>性价比高 25</span><span>与描述一致 21</span><span>正品保障 18</span></div></div>
+        </div>
+        <div id="reviewList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 相关推荐 ========== -->
+  <section class="section-card mt-4">
+    <div class="section-title"><h4>💖 看了又看 <span class="st-en">YOU MAY ALSO LIKE</span></h4><a href="list.html">更多好物 ›</a></div>
+    <div class="row g-3" id="relatedGrid"></div>
+  </section>
+
+  <!-- ========== 购物车区 ========== -->
+  <section class="detail-panel mt-4" id="cartSection">
+    <div class="section-title"><h4>🛒 我的购物车 <span class="st-en">SHOPPING CART</span></h4></div>
+    <div class="table-responsive">
+      <table class="table cart-table align-middle">
+        <thead><tr><th>商品</th><th>单价</th><th>数量</th><th>小计</th><th>操作</th></tr></thead>
+        <tbody id="cartBody"><tr><td colspan="5" class="text-center text-muted py-4">购物车是空的，快去挑选心仪商品吧～</td></tr></tbody>
+      </table>
+    </div>
+    <div class="d-flex justify-content-end align-items-center gap-3 flex-wrap">
+      <span class="small text-muted">已享全国包邮 · 满 199 减 50</span>
+      <span>合计：</span><span class="total-price" style="color:var(--brand);font-size:26px;font-weight:900" id="cartTotal">¥0</span>
+      <button class="btn btn-lg detail-buy" id="checkoutBtn">去结算</button>
+    </div>
+  </section>
+</div>
+
+<footer class="footer-main mt-2"><div class="container text-center"><small>© 2026 悦购优选 YUEGOU · 品质好物 悦享生活 · 全国包邮</small></div></footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="serviceBtn" title="在线客服">💬</button>
+  <button class="float-btn" id="topBtn" title="回到顶部">↑</button>
+</div>
+<div class="tabbar">
+  <a href="index.html"><span class="ti">🏠</span>首页</a>
+  <a href="list.html"><span class="ti">🧩</span>分类</a>
+  <a href="#cartSection" class="active"><span class="ti">🛒</span>购物车</a>
+  <a href="user.html"><span class="ti">👤</span>我的</a>
+</div>
+
+<div id="testStatus" hidden></div>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/cartpanel.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/detail.js"></script>
+</body>
+</html>

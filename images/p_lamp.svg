@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3d6"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient></defs>
+<rect width="400" height="400" rx="24" fill="url(#g)"/>
+<path d="M135 130 l130 0 -30 80 -70 0 z" fill="#f39c12"/><rect x="193" y="210" width="14" height="90" fill="#7f8c8d"/><ellipse cx="200" cy="310" rx="60" ry="16" fill="#34495e"/><circle cx="200" cy="215" r="14" fill="#f1c40f"/>
+<text x="200" y="368" font-size="24" font-family="Microsoft YaHei,sans-serif" fill="#333" text-anchor="middle" font-weight="bold">护眼台灯</text>
+</svg>

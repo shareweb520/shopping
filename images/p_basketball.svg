@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0dd"/><stop offset="1" stop-color="#ffd9a8"/></linearGradient></defs>
+<rect width="400" height="400" rx="24" fill="url(#g)"/>
+<circle cx="200" cy="215" r="105" fill="#e67e22"/><path d="M95 215 h210 M200 110 v210 M130 140 q140 150 0 150 M270 140 q-140 150 0 150" fill="none" stroke="#2c3e50" stroke-width="6"/>
+<text x="200" y="368" font-size="24" font-family="Microsoft YaHei,sans-serif" fill="#333" text-anchor="middle" font-weight="bold">篮球</text>
+</svg>

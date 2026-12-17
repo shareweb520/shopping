@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e8d8"/><stop offset="1" stop-color="#e8cdae"/></linearGradient></defs>
+<rect width="400" height="400" rx="24" fill="url(#g)"/>
+<path d="M135 150 v-20 a65 65 0 0 1 130 0 v20" fill="none" stroke="#8e5a3c" stroke-width="14"/><rect x="115" y="140" width="170" height="170" rx="24" fill="#a06a48"/><rect x="140" y="200" width="120" height="90" rx="12" fill="#c08a63"/><rect x="185" y="235" width="30" height="20" rx="6" fill="#f1c40f"/>
+<text x="200" y="368" font-size="24" font-family="Microsoft YaHei,sans-serif" fill="#333" text-anchor="middle" font-weight="bold">时尚双肩包</text>
+</svg>
